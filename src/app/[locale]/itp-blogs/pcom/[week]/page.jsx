@@ -6,6 +6,7 @@ import Week05 from './components/Week05';
 import Week06 from './components/Week06';
 import Week07 from './components/Week07';
 import Week08 from './components/Week08';
+import Week09 from './components/Week09';
 import Week10 from './components/Week10';
 
 
@@ -29,6 +30,8 @@ const PcomPage = ({ params }) => {
       return <Week07 />;
     case 'week-08':
       return <Week08 />;
+    case 'week-09':
+        return <Week09 />;
     case 'week-10':
         return <Week10 />;
     default:

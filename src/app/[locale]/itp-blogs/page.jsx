@@ -49,7 +49,7 @@ const pcomWeeks = [
   },
   {
     week: 'week-09',
-    title: '',
+    title: 'Final Project — Self-made instrument',
   },
   {
     week: 'week-10',
