@@ -3,6 +3,7 @@ import { Link } from '@/i18n/routing';
 import PageTitle from '@/components/PageTitle';
 
 const hypercinemaWeeks = [
+  {week: 'week-00', title: 'Film Review'},
   { week: 'week-01', title: 'Turns Out, I Have Ears' },
   { week: 'week-02', title: 'Urban Sound Hunter' },
   { week: 'week-03', title: `doo doo loo doo, da-da-da. Let's make some noise` },
