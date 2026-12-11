@@ -8,6 +8,11 @@ import Week07 from './components/Week07';
 import Week08 from './components/Week08';
 import Week09 from './components/Week09';
 import Week10 from './components/Week10';
+import Week11 from './components/Week11';
+import Week12 from './components/Week12';
+import Week13 from './components/Week13';
+import Week14 from './components/Week14';
+
 
 
 const PcomPage = ({ params }) => {
@@ -34,6 +39,14 @@ const PcomPage = ({ params }) => {
         return <Week09 />;
     case 'week-10':
         return <Week10 />;
+    case 'week-11':
+        return <Week11 />;
+    case 'week-12':
+        return <Week12 />;
+    case 'week-13':
+        return <Week13 />;
+    case 'week-14':
+        return <Week14 />;
     default:
       return <div>Cannot find {week}</div>;
   }

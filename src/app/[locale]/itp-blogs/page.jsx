@@ -56,6 +56,22 @@ const pcomWeeks = [
     week: 'week-10',
     title: 'Motor-gascar: The Motor Adventure',
   },
+  {
+    week: 'week-11',
+    title: 'Final Project — Self-made instrument discussion',
+  },
+  {
+    week: 'week-12',
+    title: 'Final Project — Self-made instrument usertest',
+  },
+  {
+    week: 'week-13',
+    title: 'Final Project — Self-made instrument playtest',
+  },
+  {
+    week: 'week-14',
+    title: 'Let us rock on the class',
+  },
 ];
 
 export default function ItpBlogsPage() {
